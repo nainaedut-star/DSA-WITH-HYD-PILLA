@@ -1,4 +1,4 @@
-package Java;
+ 
 public class DataTypes_Variables {
     
     static int staticVar = 10; // class variable

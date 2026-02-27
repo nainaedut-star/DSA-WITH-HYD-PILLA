@@ -1,4 +1,4 @@
-package Java;
+ 
 public class Recursion_Factorial{
     static int factorial(int x){
         if (x<2){

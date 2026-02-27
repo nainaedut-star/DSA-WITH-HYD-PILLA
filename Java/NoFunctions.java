@@ -1,4 +1,4 @@
-package Java;
+ 
 public class NoFunctions{
     public static void main (String args[]){
         int x=10;

@@ -1,4 +1,3 @@
-package Java;
 class TypeCast {
     public static void main(String[] args) {
         //implicit conversion (Widening)

@@ -1,4 +1,4 @@
-package Java;
+ 
 public class Method_Calls_Flow{
     static void method3() {
         System.out.println("Inside method3");

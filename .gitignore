@@ -1,0 +1,19 @@
+# Ignore compiled Java class files
+*.class
+**/*.class
+
+# Ignore common Java build/output dirs
+/bin/
+/out/
+/target/
+/build/
+
+# IDE files
+.classpath
+.project
+.settings/
+.vscode/
+
+# OS files
+Thumbs.db
+.DS_Store
